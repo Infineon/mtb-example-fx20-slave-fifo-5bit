@@ -39,7 +39,7 @@
 #include "cy_gpif_header.h"
 #include "timers.h"
 #include "cy_fx_common.h"
-#include "../app_version.h"
+#include "app_version.h"
 #include "cy_app_utils.h"
 #include "cybsp.h"
 

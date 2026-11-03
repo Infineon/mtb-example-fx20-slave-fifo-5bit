@@ -18,7 +18,7 @@ Key protocol features:
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-fx20-slave-fifo-5bit)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDEzNTkiLCJTcGVjIE51bWJlciI6IjAwMi00MTM1OSIsIkRvYyBUaXRsZSI6IkVaLVVTQiZ0cmFkZTsgRlgyMDogNS1iaXQgc3luY2hyb25vdXMgc2xhdmUgRklGTyBhcHBsaWNhdGlvbiIsInJpZCI6InN1bWl0Lmt1bWFyQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4wLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiV0lSRUQiLCJEb2MgRmFtaWx5IjoiU1NfVVNCIn0=)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDEzNTkiLCJTcGVjIE51bWJlciI6IjAwMi00MTM1OSIsIkRvYyBUaXRsZSI6IkVaLVVTQiZ0cmFkZTsgRlgyMDogNS1iaXQgc3luY2hyb25vdXMgc2xhdmUgRklGTyBhcHBsaWNhdGlvbiIsInJpZCI6InN1bWl0Lmt1bWFyQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4wLjEiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiV0lSRUQiLCJEb2MgRmFtaWx5IjoiU1NfVVNCIn0=)
 
 
 ## Requirements
@@ -580,6 +580,7 @@ Document title: *CE241359* – *EZ-USB&trade; FX20: 5-bit synchronous slave FIFO
  Version | Description of change
  ------- | ---------------------
  1.0.0   | New code example
+ 1.0.1   | Corrected code example documentation
 
 <br>
 
